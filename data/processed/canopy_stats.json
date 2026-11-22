@@ -1,0 +1,13 @@
+{
+  "source": "KyFromAbove Phase 2 COPC first returns, classes 1 and 2",
+  "tree_window_m": 5,
+  "min_height_m": 3.0,
+  "tree_count": 227307,
+  "trees_inside_ohv": 150407,
+  "first_returns_binned": 50646209,
+  "chm_cells": 16270650,
+  "cells_above_45m_excluded_from_trees": 0,
+  "density_cell_m": 16,
+  "density_max_per_ha": 507.8125,
+  "density_mean_per_ha": 135.48553466796875
+}

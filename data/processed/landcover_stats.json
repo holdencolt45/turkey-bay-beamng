@@ -1,0 +1,12 @@
+{
+  "forest": 9502441,
+  "open_grass": 3715782,
+  "bare_dirt_gravel": 437165,
+  "water": 3121828,
+  "fractions": {
+    "forest": 0.5664,
+    "open_grass": 0.2215,
+    "bare_dirt_gravel": 0.0261,
+    "water": 0.1861
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "orientation": {
+    "node_abs_err_median_m": 0.02740442007780075,
+    "node_abs_err_p90_m": 0.10342499613761902,
+    "west_mean_z": 2.2573087215423584,
+    "east_mean_z": 46.50965881347656,
+    "min_z": 0.747039794921875,
+    "max_z": 89.30319213867188
+  },
+  "lake": {
+    "pixels": 3106124,
+    "x0": 0,
+    "x1": 2399,
+    "y0": 0,
+    "y1": 3817,
+    "bed_min": 0.07999999821186066,
+    "bed_max": 1.4096581935882568
+  },
+  "cut": {
+    "pixels_cut": 589963,
+    "pixels_painted_dirt": 878374
+  },
+  "ter": {
+    "bytes": 50331708,
+    "version": 9,
+    "size": 4096,
+    "z_min": 0.080535888671875,
+    "z_max": 89.30319213867188,
+    "navd_min": 107.08053588867188,
+    "navd_max": 196.30319213867188,
+    "layer_counts": {
+      "tb_forest_floor": 11812684,
+      "tb_grass": 737520,
+      "tb_dirt": 3963993,
+      "tb_gravel": 123541,
+      "tb_rock": 139478
+    },
+    "samples": [
+      {
+        "x": 0,
+        "y": 0,
+        "u16": 58,
+        "z_m": 0.0805
+      },
+      {
+        "x": 0,
+        "y": 4095,
+        "u16": 26092,
+        "z_m": 36.23
+      },
+      {
+        "x": 4095,
+        "y": 0,
+        "u16": 28379,
+        "z_m": 39.4057
+      },
+      {
+        "x": 4095,
+        "y": 4095,
+        "u16": 58700,
+        "z_m": 81.5079
+      },
+      {
+        "x": 200,
+        "y": 2000,
+        "u16": 58,
+        "z_m": 0.0805
+      },
+      {
+        "x": 3000,
+        "y": 3000,
+        "u16": 55247,
+        "z_m": 76.7132
+      }
+    ],
+    "materials": [
+      "tb_forest_floor",
+      "tb_grass",
+      "tb_dirt",
+      "tb_gravel",
+      "tb_rock"
+    ]
+  },
+  "ohv_segments": 339,
+  "paved_segments": 8,
+  "skipped_unpaved_non_ohv": 1475,
+  "width_sources": {
+    "default": 239,
+    "lidar": 52,
+    "rides": 38,
+    "forced_4m_8357": 1,
+    "both_average": 7,
+    "forced_4m_3303": 1,
+    "forced_4m_7211": 1
+  },
+  "scene": {
+    "ohv_decals": 874,
+    "paved_decals": 24,
+    "lake_center": [
+      1199.5,
+      1908.5,
+      0.75
+    ],
+    "lake_grid_m": 3984.0
+  },
+  "spawn": {
+    "trail_id": "USFS-ohv_trail-158-0",
+    "name": "MAIN TRAIL, PTS. 1-9",
+    "trail_number": "YQMYM01",
+    "part": 0,
+    "parts": 1,
+    "x": 2246.679,
+    "y": 573.24,
+    "ground_z": 3.725862503051758,
+    "spawn_z": 4.425862503051758,
+    "dx": 0.0,
+    "dy": 0.06999999999993634,
+    "rotation": [
+      1.0,
+      0.0,
+      0,
+      -0.0,
+      1.0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "cameras": [
+    {
+      "name": "chase",
+      "x": 2246.679,
+      "y": 573.2295,
+      "z": 6.125862503051758,
+      "lookx": 2246.679,
+      "looky": 573.31,
+      "lookz": 4.525862503051758
+    },
+    {
+      "name": "trail",
+      "x": 2228.679,
+      "y": 565.24,
+      "z": 9.725862503051758,
+      "lookx": 2271.679,
+      "looky": 588.24,
+      "lookz": 4.225862503051758
+    },
+    {
+      "name": "lake",
+      "x": 40,
+      "y": 1908.5,
+      "z": 18,
+      "lookx": 180,
+      "looky": 1948.5,
+      "lookz": 1
+    },
+    {
+      "name": "overview",
+      "x": 2166.679,
+      "y": 493.24,
+      "z": 73.72586250305176,
+      "lookx": 2286.679,
+      "looky": 613.24,
+      "lookz": 3.725862503051758
+    }
+  ],
+  "level": "/home/jorby/.local/share/Steam/steamapps/compatdata/284160/pfx/drive_c/users/steamuser/AppData/Local/BeamNG/BeamNG.drive/current/mods/unpacked/turkey_bay/levels/turkey_bay"
+}

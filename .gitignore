@@ -1,0 +1,59 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Raw source data: lidar, NAIP, DEM tiles, OSM extracts, USFS zips, personal GPX
+data/raw/
+
+# Large rasters, DEM/GeoTIFF mosaics, lidar, and terrain outputs
+# (small processed tables, landcover previews, and viewer assets stay in the repo)
+*.laz
+*.las
+*.copc.laz
+data/processed/dem_1m_utm16n.tif
+data/processed/naip_1m.tif
+data/processed/canopy_height_1m.tif
+*.ter
+terrain/heightmap_u16.png
+terrain/hillshade_trails.png
+
+# BeamNG level backups (the playable level lives in the game mods folder)
+backups/
+
+# Archives and bulky dumps
+*.zip
+
+# Internal bot instructions
+prompt.md
+
+# Personal ride GPS tracks (raw GPX and processed track geometries)
+# Processed width/usage tables are kept.
+*.gpx
+data/processed/rides_clipped.geojson
+data/processed/ride_offtrail.geojson
+viewer/assets/rides.json
+viewer/assets/offtrail.json
+
+# Editor / backup crumbs
+*.bak
+*.bak-*
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal ride details (dates, activity names, per-ride usage)
+data/processed/rides_summary.json
+
+# Personal ride details (dates, activity names, per-ride usage)
+data/processed/trail_usage.csv
+
+# Personal ride details (dates, activity names, per-ride usage)
+data/processed/trail_usage.geojson
+
+# Personal ride details (dates, activity names, per-ride usage)
+RESULT-rides.md

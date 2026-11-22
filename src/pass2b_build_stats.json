@@ -1,0 +1,109 @@
+{
+  "target": 70000,
+  "planted": 70000,
+  "pine": 12648,
+  "broadleaf": 57352,
+  "pine_percent": 18,
+  "meshes": {
+    "tree_oak_forest_b": 10669,
+    "tree_beech_forest_b": 12864,
+    "tree_beech_forest_a": 10804,
+    "tree_oak_forest_a": 10715,
+    "tree_beech_large_c": 10727,
+    "tree_douglasfir_small_a": 572,
+    "tree_douglasfir_large_c": 6121,
+    "tree_oak_sml_b": 488,
+    "tree_douglasfir_large_b": 5955,
+    "tree_oak_large_a": 791,
+    "tree_beech_small_b": 294
+  },
+  "mesh_tops_m": {
+    "tree_oak_sml_b": 9.02,
+    "tree_beech_small_b": 11.16,
+    "tree_oak_large_a": 12.12,
+    "tree_oak_forest_a": 15.24,
+    "tree_oak_forest_b": 15.3,
+    "tree_beech_large_c": 16.83,
+    "tree_beech_forest_a": 19.74,
+    "tree_beech_forest_b": 20.77,
+    "tree_douglasfir_small_a": 12.82,
+    "tree_douglasfir_large_c": 18.68,
+    "tree_douglasfir_large_b": 21.09
+  },
+  "height_m": {
+    "min": 3.119999885559082,
+    "median": 25.46500015258789,
+    "max": 44.34000015258789
+  },
+  "scale": {
+    "min": 0.2800312042236328,
+    "median": 1.4072948694229126,
+    "max": 2.301927089691162
+  },
+  "candidates": 211378,
+  "painted_cells": 598256,
+  "trail_material": "tb_packed_trail",
+  "trail_groundmodel": "GRAVEL",
+  "decal_source": "dirt_tiretracks",
+  "materials": [
+    "tb_forest_floor",
+    "tb_grass",
+    "tb_dirt",
+    "tb_gravel",
+    "tb_rock",
+    "tb_packed_trail"
+  ],
+  "depth": {
+    "file": "/home/jorby/.local/share/Steam/steamapps/compatdata/284160/pfx/drive_c/users/steamuser/AppData/Local/BeamNG/BeamNG.drive/current/mods/unpacked/turkey_bay/levels/turkey_bay/theTerrain.ter.depth.png",
+    "mode": "L",
+    "size": [
+      4096,
+      4096
+    ],
+    "min": 84,
+    "max": 255,
+    "white_fraction": 0.8168749809265137,
+    "row0": "world south, same order as theTerrain.ter",
+    "black_equals_m": 1.0,
+    "rewritten_this_run": false
+  },
+  "lake": {
+    "deep": {
+      "x": 857,
+      "y": 76,
+      "z": 0.080535888671875,
+      "column_m": 0.669464111328125
+    },
+    "shore": {
+      "x": 863,
+      "y": 1848,
+      "wet_x": 811,
+      "z": 2.5452117919921875,
+      "wet_column_m": 0.50006103515625,
+      "note": "Camera stands on the low east bank and looks west onto the bed."
+    },
+    "column_median_m": 0.669464111328125,
+    "column_p90_m": 0.669464111328125,
+    "column_max_m": 0.669464111328125,
+    "water_cells": 3121864
+  },
+  "spots": {
+    "woods_a": {
+      "x": 3012.869,
+      "y": 1704.29,
+      "dx": 1.6299999999996544,
+      "dy": -1.9500000000000455,
+      "z": 40.38319396972656
+    },
+    "woods_b": {
+      "x": 2699.479,
+      "y": 3300.48,
+      "dx": -1.0,
+      "dy": 4.898999999999887,
+      "z": 85.63325500488281
+    }
+  },
+  "spawn_clear_m": 15.0,
+  "water_z": 0.75,
+  "note": "Terrain heights were not rewritten. Depth row 0 is world south."
+}

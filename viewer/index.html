@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Turkey Bay OHV</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="view">
+      <canvas id="canvas"></canvas>
+      <div id="north" title="North">
+        <div id="north-arrow">N</div>
+      </div>
+      <div id="scale">
+        <div id="scale-bar"></div>
+        <div id="scale-label">—</div>
+      </div>
+    </div>
+    <aside id="panel">
+      <h1>Turkey Bay OHV</h1>
+      <p id="status">Loading map…</p>
+      <label class="block">Vertical scale
+        <input id="exag" type="range" min="1" max="4" step="0.1" value="1">
+        <span id="exag-label">1.0× true</span>
+      </label>
+      <fieldset>
+        <legend>Surface</legend>
+        <label><input type="radio" name="surface" value="naip" checked> NAIP photo</label>
+        <label><input type="radio" name="surface" value="landcover"> Land cover</label>
+      </fieldset>
+      <fieldset>
+        <legend>Layers</legend>
+        <div id="layers"></div>
+      </fieldset>
+      <div id="info">
+        <p class="muted">Click a trail for its number, name, and attributes.</p>
+      </div>
+      <button id="drive" type="button">Drive height</button>
+      <div id="drive-box" hidden>
+        <label class="block">Along the trail
+          <input id="along" type="range" min="0" max="1000" step="1" value="300">
+        </label>
+        <p id="drive-readout"></p>
+        <p class="muted">Eye is 1.5 m above the ground. Wheel or arrow keys move along the trail. Esc leaves this view.</p>
+      </div>
+      <p class="muted" id="foot"></p>
+    </aside>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

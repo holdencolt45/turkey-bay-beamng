@@ -1,0 +1,26 @@
+{
+  "ohv_acres": 2176.11208007,
+  "ohv_width_m": 3549.851300000213,
+  "ohv_height_m": 3696.3774500004947,
+  "usfs_ohv_features": 335,
+  "usfs_ohv_km": 121.671,
+  "usfs_ohv_unique_numbers": 333,
+  "usfs_ohv_km_inside_polygon": 119.355,
+  "usfs_road_features": 18,
+  "usfs_road_km": 6.928,
+  "osm_features": 1458,
+  "osm_km": 136.013,
+  "osm_by_highway_km": {
+    "cycleway": 4.229,
+    "path": 0.647,
+    "residential": 2.619,
+    "secondary": 1.834,
+    "service": 0.546,
+    "track": 122.719,
+    "trunk": 1.723,
+    "unclassified": 1.697
+  },
+  "usfs_length_within_20m_of_osm": 1.0,
+  "osm_length_within_20m_of_usfs": 0.8979,
+  "osm_named_turkey_bay_elements": 3
+}

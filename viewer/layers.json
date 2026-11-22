@@ -1,0 +1,117 @@
+{
+  "name": "Turkey Bay OHV",
+  "generated": "2026-11-21T18:39:29",
+  "frame": {
+    "crs": "EPSG:26916",
+    "origin_sw_easting": 400793.0,
+    "origin_sw_northing": 4066575.0,
+    "samples": 1025,
+    "span_m": 4095.0,
+    "spacing_m": 3.9990234375,
+    "z_offset_navd88_m": 107.0,
+    "max_height_m": 91.0,
+    "lake_z_m": 0.75,
+    "row0_of_height_bin": "south",
+    "image_row0": "north",
+    "three": "x east, y up, z = -north"
+  },
+  "terrain": {
+    "height": "assets/height_u16.bin",
+    "height_encoding": "uint16 le, row-major, row 0 south, z_m = u16 * max_height_m / 65536",
+    "naip": "assets/naip.jpg",
+    "landcover": "assets/landcover.png",
+    "naip_px": 2048,
+    "landcover_px": 2048
+  },
+  "layers": [
+    {
+      "id": "ohv",
+      "label": "Official OHV trails (339)",
+      "available": true,
+      "kind": "lines",
+      "on": true,
+      "color": "#e37b1a",
+      "note": "",
+      "file": "assets/ohv.json",
+      "count": 339
+    },
+    {
+      "id": "paved",
+      "label": "Paved roads (8)",
+      "available": true,
+      "kind": "lines",
+      "on": true,
+      "color": "#d5d8de",
+      "note": "",
+      "file": "assets/paved.json",
+      "count": 8
+    },
+    {
+      "id": "boundary",
+      "label": "OHV boundary (7)",
+      "available": true,
+      "kind": "lines",
+      "on": true,
+      "color": "#ffffff",
+      "note": "",
+      "file": "assets/boundary.json",
+      "count": 7
+    },
+    {
+      "id": "water",
+      "label": "Lake water",
+      "available": true,
+      "kind": "water",
+      "on": true,
+      "color": "#2f6f9a",
+      "note": "",
+      "z_m": 0.75
+    },
+    {
+      "id": "trees",
+      "label": "Trees (23469)",
+      "available": true,
+      "kind": "trees",
+      "on": false,
+      "color": "#1f6b32",
+      "note": "",
+      "file": "assets/trees.bin",
+      "count": 23469,
+      "cell_m": 24.0,
+      "record": "float32 le x, north, ground_z, height"
+    },
+    {
+      "id": "widths",
+      "label": "Trail widths (62)",
+      "available": true,
+      "kind": "widths",
+      "on": false,
+      "color": "#ffb000",
+      "note": "",
+      "file": "assets/ohv.json",
+      "count": 62
+    },
+    {
+      "id": "rides",
+      "label": "Holden's rides (7)",
+      "available": true,
+      "kind": "lines",
+      "on": true,
+      "color": "#3dff8a",
+      "note": "",
+      "file": "assets/rides.json",
+      "count": 7
+    },
+    {
+      "id": "offtrail",
+      "label": "Off-trail reference (192)",
+      "available": true,
+      "kind": "lines",
+      "on": false,
+      "color": "#ff4ad8",
+      "note": "",
+      "file": "assets/offtrail.json",
+      "count": 192
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "crs": "EPSG:26916",
+  "crs_name": "NAD83 / UTM zone 16N",
+  "vertical_datum": "NAVD88",
+  "origin_sw_easting": 400793.0,
+  "origin_sw_northing": 4066575.0,
+  "size": 4096,
+  "square_size_m": 1.0,
+  "nominal_side_m": 4096.0,
+  "sample_span_m": 4095.0,
+  "elev_min_navd88_m": 107.747,
+  "elev_max_navd88_m": 196.303,
+  "z_offset_navd88_m": 107,
+  "max_height_m": 91,
+  "height_quantum_m": 0.0013885498046875,
+  "nodata_pixels_filled": 0,
+  "row0": "north",
+  "formula": "terrain_z_m = u16 * max_height_m / 65536; navd88_m = terrain_z_m + z_offset_navd88_m"
+}

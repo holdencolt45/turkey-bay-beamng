@@ -1,0 +1,340 @@
+trail_id,trail_number,name,length_m,width_m,source,width_lidar_m,width_rides_m,n_passes,note
+USFS-ohv_trail-0-0,BQ5B5308,5308,165.8,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-1-0,BQ8B8317,8317,67.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-2-0,BQ7B7325,7325,129.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-3-0,BQ8B8327,8327,187.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-4-0,BQ9B9312,9312,159.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-5-0,BQ9B9307,9307,155.8,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-6-0,OQ6O6207,6207,402.8,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-7-0,BQ5B5327,5327,194.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-8-0,BQ4B4308,4308,278.6,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-9-0,BQ9B9326,9326,159.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-10-0,BQ8B8312,8312,588.2,3.5,lidar,3.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-11-0,OQ9O9210,9210,290.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-12-0,OQ2O2201,2201,783.0,2.6,rides,,2.6,5,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-13-0,OQ7O7208,7208,327.2,5.5,lidar,5.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-14-0,BQ3B3342,3342,73.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-15-0,BQ3B3311,3311,342.6,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-16-0,BQ7B7310,7310,451.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-17-0,BQ7B7313,7313,348.5,4.0,default,,,2,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-18-0,OQ3O3207,3207,211.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-19-0,YQMYM04,MAIN TRAIL FROM POINT 3 TO 4,2463.1,5.5,lidar,5.5,3.4,8,tracks sit inside the lidar bench; use the bench
+USFS-ohv_trail-20-0,BQ6B6309,6309,217.4,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-21-0,BQ7B7314,7314,164.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-22-0,BQ7B7348,7348,164.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-23-0,OQ6O6211,6211,183.7,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-24-0,BQ8B8346,8346,495.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-25-0,BQ9B9330,9330,204.5,5.5,lidar,5.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-26-0,BQ1B1303,1303,56.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-27-0,BQ6B6307,6307,283.9,4.5,rides,,4.5,4,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-28-0,OQ7O7210,7210,247.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-29-0,OQ8O8204,8204,564.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-30-0,BQ3B3326,3326,186.7,8.0,lidar,8.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-31-0,BQ7B7336,7336,118.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-32-0,OQ3O3203,3203,917.0,5.5,lidar,5.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-33-0,BQ8B8301,8301,319.5,5.3,rides,,5.3,2,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-34-0,BQ8B8334,8334,37.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-35-0,BQ5B5321,5321,190.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-36-0,OQ9O9202,9202,1183.3,5.0,rides,,5.0,7,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-37-0,BQ8B8356,8356,343.4,5.1,rides,,5.1,13,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-38-0,BQ7B7307,7307,514.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-39-0,BQ6B6312,6312,191.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-40-0,BQ7B7317,7317,323.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-41-0,BQ6B6308,6308,218.2,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-42-0,YQMYM06,MAIN TRAIL PT 8-E,847.7,6.0,rides,,6.0,20,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-43-0,BQ5B5302,5302,862.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-44-0,BQ6B6317,6317,33.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-45-0,BQ3B3336,3336,103.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-46-0,BQ8B8325,8325,332.7,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-47-0,OQ9O9205,9205,384.9,6.0,lidar,6.0,,2,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-48-0,BQ6B6304,6304,317.6,2.1,rides,,2.1,4,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-49-0,BQ8B8357,8357,355.0,9.5,rides,,9.5,5,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-50-0,BQ8B8314,8314,83.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-51-0,BQ3B3318,3318,270.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-52-0,BQ7B7301,7301,495.9,4.6,rides,,4.6,8,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-53-0,BQ3B3305,3305,375.2,4.0,default,,,4,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-54-0,BQ9B9317,9317,94.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-55-0,BQ9B9331,9331,108.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-56-0,BQ6B6311,6311,211.9,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-57-0,BQ7B7302,7302,493.6,4.0,default,,,2,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-58-0,BQ5B5320,5320,260.9,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-59-0,BQ8B8328,8328,412.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-60-0,OQ9O9203,9203,714.5,2.1,rides,,2.1,4,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-61-0,BQ8B8340,8340,268.9,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-62-0,BQ8B8324,8324,396.3,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-63-0,BQ2B2304,2304,119.0,2.5,lidar,2.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-64-0,BQ3B3307,3307,451.5,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-65-0,OQ5O5208,5208,95.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-66-0,OQ6O6209,6209,326.8,6.0,lidar,6.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-67-0,BQ3B3345,3345,176.2,6.0,lidar,6.0,,2,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-68-0,OQ7O7205,7205,674.6,7.8,rides,5.5,7.8,8,"driven spread is wider than the lidar bench, with 3 or more passes"
+USFS-ohv_trail-69-0,BQ5B5312,5312,171.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-70-0,BQ4B4309,4309,127.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-71-0,BQ8B8326,8326,192.7,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-72-0,BQ8B8343,8343,107.4,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-73-0,BQ8B8341,8341,185.0,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-74-0,BQ2B2302,2302,284.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-75-0,BQ9B9321,9321,60.0,7.0,lidar,7.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-76-0,OQ3O3206,3206,334.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-77-0,BQ9B9306,9306,163.7,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-78-0,BQ6B6302,6302,487.5,4.3,rides,,4.3,7,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-79-0,BQ3B3320,3320,219.7,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-80-0,BQ9B9318,9318,476.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-81-0,BQ5B5317,5317,50.0,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-82-0,BQ8B8313,8313,61.3,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-83-0,BQ9B9327,9327,171.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-84-0,BQ8B8308,8308,125.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-85-0,BQ8B8307,8307,285.3,3.3,rides,,3.3,3,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-86-0,BQ8B8353,8353,308.0,4.0,default,,,4,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-87-0,BQ1B1302,1302,76.1,3.0,lidar,3.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-88-0,OQ6O6205,6205,965.0,4.5,lidar,4.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-89-0,BQ7B7338,7338,229.0,5.0,lidar,5.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-90-0,BQ8B8350,8350,143.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-91-0,BQ3B3306,3306,433.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-92-0,BQ5B5314,5314,99.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-93-0,YQMYM05,MAIN TRAIL PT D-2,927.5,5.2,rides,,5.2,22,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-94-0,BQ8B8304,8304,145.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-95-0,OQ9O9204,9204,651.0,6.0,lidar,6.0,,4,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-96-0,BQ3B3310,3310,351.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-97-0,BQ4B4316,4316,75.4,4.5,lidar,4.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-98-0,BQ3B3343,3343,74.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-99-0,BQ4B4314,4314,73.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-100-0,BQ3B3339,3339,219.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-101-0,BQ8B8339,8339,240.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-102-0,OQ7O7206,7206,352.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-103-0,BQ7B7340,7340,176.3,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-104-0,BQ3B3309,3309,278.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-105-0,OQ5O5206,5206,568.0,4.0,default,,,2,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-106-0,BQ7B7309,7309,315.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-107-0,BQ9B9301,9301,480.8,6.3,rides,,6.3,9,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-108-0,YQMYM07,MAIN TRAIL AROUND PONDS,634.6,5.0,rides,,5.0,7,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-109-0,BQ9B9313,9313,138.7,4.0,lidar,4.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-110-0,BQ8B8355,8355,108.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-111-0,BQ7B7321,7321,218.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-112-0,BQ7B7342,7342,135.9,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-113-0,BQ5B5311,5312,240.4,5.5,lidar,5.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-114-0,BQ9B9308,9308,121.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-115-0,BQ3B3314,3314,278.5,2.8,both,3.0,2.5,3,ride spread and lidar bench agree within 1.5 m
+USFS-ohv_trail-116-0,BQ8B8338,8338,185.0,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-117-0,BQ8B8319,8319,105.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-118-0,BQ7B7323,7323,184.7,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-119-0,BQ7B7354,7354,59.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-120-0,BQ4B4313,4313,118.3,5.5,lidar,5.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-121-0,BQ4B4306,4306,182.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-122-0,BQ3B3341,3341,100.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-123-0,OQ8O8203,8203,351.7,5.5,lidar,5.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-124-0,BQ6B6315,6315,161.0,4.0,default,,,2,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-125-0,OQ6O6206,6206,629.4,7.0,lidar,7.0,3.6,11,tracks sit inside the lidar bench; use the bench
+USFS-ohv_trail-126-0,BQ7B7347,7347,74.0,3.0,lidar,3.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-127-0,BQ8B8330,8330,330.7,4.0,default,,,2,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-128-0,BQ5B5324,5324,292.7,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-129-0,BQ5B5301,5301,658.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-130-0,BQ5B5310,5310,139.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-131-0,BQ5B5326,5326,169.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-132-0,BQ8B8335,8335,179.1,4.0,default,,,2,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-133-0,BQ3B3301,3301,607.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-133-1,BQ3B3301,3301,996.0,4.5,rides,,4.5,5,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-134-0,OQ3O3201,3201,1437.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-134-1,OQ3O3201,3201,0.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-134-2,OQ3O3201,3201,1058.7,4.0,default,,,3,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-135-0,BQ7B7316,7316,337.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-136-0,BQ7B7308,7308,409.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-137-0,BQ9B9320,9320,61.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-138-0,BQ6B6313,6313,176.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-139-0,BQ4B4315,4315,94.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-140-0,OQ3O3204,3204,781.0,6.0,lidar,6.0,,3,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-141-0,BQ8B8342,8342,177.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-142-0,BQ8B8316,8316,77.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-143-0,OQ9O9208,9208,105.7,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-144-0,BQ9B9305,9305,47.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-145-0,BQ8B8323,8323,398.2,4.0,lidar,4.0,,1,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-146-0,BQ9B9324,9324,92.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-147-0,BQ8B8331,8331,120.6,4.5,lidar,4.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-148-0,BQ1B1301,1301,130.4,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-149-0,BQ3B3317,3317,141.4,5.5,lidar,5.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-150-0,OQ8O8207,8207,695.0,5.0,both,4.5,5.4,14,ride spread and lidar bench agree within 1.5 m
+USFS-ohv_trail-151-0,BQ5B5325,5325,307.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-152-0,BQ8B8321,8321,90.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-153-0,OQ6O6213,6213,69.9,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-154-0,OQ5O5202,5202,821.3,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-155-0,OQ9O9209,9209,266.3,3.5,lidar,3.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-156-0,BQ5B5313,5313,147.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-157-0,BQ8B8345,8345,261.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-158-0,YQMYM01,"MAIN TRAIL, PTS. 1-9",8725.2,5.1,rides,,5.1,92,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-159-0,BQ3B3327,3327,168.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-160-0,BQ8B8303,8303,273.1,6.0,lidar,6.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-161-0,BQ8B8310,8310,196.7,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-162-0,BQ3B3322,3322,201.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-163-0,BQ9B9304,9304,56.7,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-164-0,BQ3B3302,3302,982.9,4.0,default,,,3,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-165-0,BQ7B7330,7330,132.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-166-0,OQ3O3205,3205,686.8,4.6,rides,,4.6,7,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-167-0,OQ5O5207,5207,261.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-168-0,OQ6O6208,6208,422.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-169-0,BQ7B7352,7352,23.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-170-0,BQ8B8359,8359,195.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-171-0,BQ4B4312,4312,95.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-172-0,BQ2B2305,2305,291.8,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-173-0,BQ7B7306,7306,576.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-174-0,BQ9B9323,9323,86.1,5.5,lidar,5.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-175-0,BQ7B7339,7339,115.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-176-0,OQ2O2203,2203,203.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-177-0,OQ8O8208,8208,198.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-178-0,BQ7B7318,7318,276.5,2.9,rides,,2.9,2,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-179-0,BQ9B9311,9311,124.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-180-0,BQ5B5319,5319,217.9,4.0,default,,,2,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-181-0,BQ7B7322,7322,170.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-182-0,OQ5O5203,5203,825.0,4.0,default,,,2,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-183-0,BQ3B3335,3335,118.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-184-0,BQ4B4304,4304,372.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-185-0,BQ4B4311,4311,149.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-186-0,BQ3B3334,3334,98.5,5.5,lidar,5.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-187-0,BQ3B3338,3338,136.4,5.5,lidar,5.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-188-0,OQ7O7202,7202,1148.5,8.2,rides,,8.2,10,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-189-0,BQ5B5309,5309,179.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-190-0,BQ9B9319,9319,74.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-191-0,BQ7B7312,3312,415.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-192-0,OQ5O5204,5204,357.4,4.0,lidar,4.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-193-0,BQ4B4307,4307,218.1,2.9,rides,,2.9,2,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-194-0,BQ3B3347,3347,235.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-195-0,BQ4B4310,4310,284.7,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-196-0,BQ3B3332,3332,105.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-197-0,BQ6B6314,6314,172.3,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-198-0,OQ5O5201,5201,1773.1,3.3,rides,,3.3,8,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-199-0,BQ3B3330,3330,127.0,5.5,lidar,5.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-200-0,BQ6B6310,6310,170.3,4.0,lidar,4.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-201-0,BQ2B2303,2303,154.3,3.8,lidar,3.8,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-202-0,BQ7B7337,7337,256.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-203-0,BQ3B3313,3313,240.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-204-0,BQ8B8329,8329,130.7,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-205-0,BQ9B9315,9315,101.3,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-206-0,BQ9B9325,9325,144.3,6.0,lidar,6.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-207-0,BQ3B3329,3329,231.0,4.0,default,,,2,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-208-0,BQ7B7304,7304,893.8,4.0,default,,,3,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-209-0,BQ9B9314,9314,66.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-210-0,OQ9O9206,9206,276.8,6.0,lidar,6.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-211-0,BQ7B7327,7327,247.8,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-212-0,BQ5B5303,5303,306.7,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-213-0,BQ5B5323,5323,129.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-214-0,BQ3B3308,3308,292.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-215-0,BQ9B9303,9303,46.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-216-0,BQ8B8347,8347,149.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-217-0,BQ6B6301,6301,373.5,6.2,rides,,6.2,5,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-218-0,BQ5B5329,5329,171.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-219-0,BQ4B4317,4317,46.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-220-0,BQ3B3303,3303,423.9,6.6,rides,4.0,6.6,4,"driven spread is wider than the lidar bench, with 3 or more passes"
+USFS-ohv_trail-221-0,BQ9B9309,9309,251.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-222-0,OQ6O6201,6201,1339.8,4.7,both,4.0,5.3,6,ride spread and lidar bench agree within 1.5 m
+USFS-ohv_trail-223-0,BQ7B7334,7334,268.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-224-0,BQ7B7346,7346,68.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-225-0,BQ9B9328,9328,146.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-226-0,BQ6B6305,6305,292.8,2.6,rides,,2.6,4,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-227-0,BQ4B4301,4301,906.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-228-0,OQ4O4202,4202,447.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-229-0,BQ5B5307,5307,290.9,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-230-0,BQ5B5315,5315,170.7,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-231-0,BQ5B5330,5330,204.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-232-0,BQ7B7343,7343,201.5,3.3,rides,,3.3,3,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-233-0,BQ9B9322,9322,72.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-234-0,BQ9B9310,9310,471.1,5.5,lidar,5.5,,2,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-235-0,OQ3O3202,3202,842.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-236-0,BQ8B8337,8337,176.1,5.3,rides,,5.3,2,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-237-0,BQ9B9302,9302,178.7,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-238-0,OQ8O8202,8202,862.1,4.3,rides,,4.3,16,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-239-0,BQ8B8344,8344,242.5,4.4,rides,,4.4,2,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-240-0,BQ9B9329,9329,72.4,4.5,lidar,4.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-241-0,BQ8B8354,8354,81.7,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-242-0,OQ7O7201,7201,1457.9,3.6,rides,,3.6,4,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-243-0,BQ3B3312,3312,273.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-244-0,OQ6O6204,6204,951.0,7.3,rides,,7.3,15,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-245-0,OQ4O4201,4201,569.2,3.5,lidar,3.5,,1,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-246-0,BQ7B7345,7345,128.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-247-0,BQ4B4305,4305,138.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-248-0,BQ5B5322,5322,93.9,4.0,default,,,2,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-249-0,BQ7B7328,7328,128.4,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-250-0,BQ7B7333,7333,354.0,7.0,lidar,7.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-251-0,BQ7B7324,7324,82.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-252-0,BQ8B8333,8333,136.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-253-0,OQ7O7209,7209,278.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-254-0,OQ8O8201,8201,1210.6,4.2,both,5.0,3.5,8,ride spread and lidar bench agree within 1.5 m
+USFS-ohv_trail-255-0,BQ9B9316,9316,92.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-256-0,BQ7B7350,7350,65.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-257-0,BQ8B8305,8305,109.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-258-0,BQ3B3323,3323,129.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-259-0,BQ5B5318,5318,186.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-260-0,BQ7B7303,7303,459.3,4.0,default,,,3,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-261-0,OQ7O7207,7207,452.7,4.0,default,,,2,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-262-0,BQ5B5306,5306,392.7,6.2,lidar,6.2,,2,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-263-0,OQ7O7203,7203,1407.8,5.5,lidar,5.5,,2,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-264-0,OQ6O6203,6203,1155.0,5.9,rides,,5.9,12,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-265-0,BQ7B7351,7351,82.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-266-0,BQ3B3346,3346,147.7,7.0,lidar,7.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-267-0,OQ6O6214,6214,44.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-268-0,BQ8B8332,8332,75.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-269-0,BQ3B3325,3325,163.1,4.0,default,,,2,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-270-0,OQ5O5209,5209,213.0,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-271-0,BQ8B8351,8351,84.7,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-272-0,BQ5B5316,5316,128.2,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-273-0,BQ7B7315,7315,590.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-274-0,BQ3B3324,3324,157.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-275-0,BQ3B3331,3331,153.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-276-0,BQ3B3321,3321,184.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-277-0,BQ6B6303,6303,396.6,4.3,rides,,4.3,5,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-278-0,BQ8B8322,8322,668.1,6.0,lidar,6.0,,2,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-279-0,BQ3B3316,3316,257.3,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-280-0,BQ3B3344,3344,96.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-281-0,BQ6B6316,6316,170.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-282-0,OQ9O9207,9207,87.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-283-0,BQ8B8358,8358,238.7,4.9,rides,,4.9,3,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-284-0,BQ3B3319,3319,217.3,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-285-0,BQ7B7331,7331,115.6,6.0,lidar,6.0,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-286-0,OQ6O6212,6212,105.6,4.0,default,,,3,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-287-0,BQ8B8360,8360,342.4,4.1,rides,,4.1,5,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-288-0,BQ6B6306,6306,279.8,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-289-0,OQ5O5205,5205,551.4,5.8,lidar,5.8,,1,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-290-0,BQ2B2301,2301,368.4,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-291-0,BQ7B7332,7332,151.7,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-292-0,BQ8B8349,8349,101.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-293-0,BQ7B7349,7349,143.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-294-0,BQ7B7329,7329,194.3,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-295-0,BQ7B7320,7320,198.9,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-296-0,OQ7O7204,7204,1118.3,4.0,default,,,8,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-297-0,BQ7B7311,7311,758.5,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-298-0,BQ4B4302,4302,657.9,6.5,lidar,6.5,,4,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-299-0,BQ4B4303,4303,271.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-300-0,OQ6O6202,6202,1148.6,3.5,lidar,3.5,7.2,4,bench kept; ride sample is too thin to override it
+USFS-ohv_trail-301-0,BQ8B8306,8306,149.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-302-0,BQ5B5328,5328,222.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-303-0,BQ7B7305,7305,600.3,7.5,rides,5.5,7.5,7,"driven spread is wider than the lidar bench, with 3 or more passes"
+USFS-ohv_trail-304-0,OQ2O2202,2202,414.7,4.0,default,,,2,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-305-0,OQ7O7211,7211,153.2,8.5,rides,,8.5,2,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-306-0,BQ8B8336,8336,260.9,3.1,both,3.0,3.3,4,ride spread and lidar bench agree within 1.5 m
+USFS-ohv_trail-307-0,BQ5B5304,5304,625.0,6.0,lidar,6.0,,1,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-308-0,BQ7B7326,7326,114.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-309-0,BQ8B8302,8302,814.6,5.3,both,5.2,5.5,6,ride spread and lidar bench agree within 1.5 m
+USFS-ohv_trail-310-0,BQ7B7341,7341,72.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-311-0,BQ7B7319,7319,245.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-312-0,BQ3B3328,3328,244.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-313-0,BQ7B7344,7344,205.3,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-314-0,BQ3B3340,3340,97.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-315-0,BQ7B7353,7353,26.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-316-0,OQ8O8205,8205,881.1,6.9,both,7.0,6.8,13,ride spread and lidar bench agree within 1.5 m
+USFS-ohv_trail-317-0,OQ8O8206,8206,315.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-318-0,BQ8B8352,8352,195.1,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-319-0,BQ8B8348,8348,183.3,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-320-0,BQ8B8311,8311,122.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-321-0,BQ7B7335,7335,442.0,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-322-0,BQ8B8320,8320,122.5,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-323-0,BQ8B8315,8315,81.6,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-324-0,BQ3B3333,3333,153.4,5.5,lidar,5.5,,0,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-325-0,BQ8B8309,8309,121.2,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-326-0,OQ6O6210,6210,188.4,2.1,rides,,2.1,3,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-327-0,BQ3B3304,3304,382.8,4.0,default,,,1,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-328-0,OQ9O9201,9201,386.5,6.0,lidar,6.0,,3,lidar bench; not enough overlapping passes for a ride width
+USFS-ohv_trail-329-0,BQ3B3315,3315,282.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-330-0,YQMYM08,TURKEY TROT,40.3,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-330-1,YQMYM08,TURKEY TROT,1006.1,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-331-0,YQMYM08-A,EXIT TRAIL FOR TURKEY TROT,36.9,4.0,default,,,0,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-332-0,BQ5B5305,5305,229.4,4.0,default,,,2,no lidar bench and no ride width; pass-1 4 m
+USFS-ohv_trail-333-0,YQMYM03,"MAIN TRAIL,  PT 6 TO DEADEND",822.9,6.7,rides,,6.7,16,no lidar bench; width from overlapping ride passes
+USFS-ohv_trail-334-0,YQMYM02,MAIN TRAILTO SILO,6026.0,4.8,rides,,4.8,61,no lidar bench; width from overlapping ride passes

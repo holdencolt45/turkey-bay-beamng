@@ -1,0 +1,13 @@
+geopandas==1.2.0
+rasterio==1.5.2
+shapely==2.2.0
+pyproj==3.8.0
+numpy==2.5.5
+pillow==13.0.0
+scipy==1.18.1
+requests==2.34.2
+pystac-client==0.9.1
+pyogrio==0.13.0
+affine==3.0.1
+laspy==2.6.1
+lazrs==0.8.0
