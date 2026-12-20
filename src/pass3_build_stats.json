@@ -1,0 +1,282 @@
+{
+  "landcover": "data/processed/landcover.tif (NAIP 2022 classes from src/03_imagery.py)",
+  "canopy": "data/processed/canopy_height_1m.tif",
+  "density": "data/processed/tree_density_16m.tif",
+  "materials": {
+    "tb_forest_floor": "DIRT, jungle base, ECU t_forest_ground_02 detail, macro 0.04",
+    "tb_grass": "GRASS",
+    "tb_dirt": "DIRT",
+    "tb_gravel": "GRAVEL",
+    "tb_rock": "ROCK",
+    "tb_packed_trail": "GRAVEL",
+    "tb_sand": "SAND",
+    "tb_mud": "MUD",
+    "tb_asphalt": "ASPHALT"
+  },
+  "layer_counts": {
+    "tb_forest_floor": 11986916,
+    "tb_grass": 834939,
+    "tb_dirt": 131236,
+    "tb_gravel": 87036,
+    "tb_rock": 43,
+    "tb_packed_trail": 597121,
+    "tb_sand": 154592,
+    "tb_mud": 2948583,
+    "tb_asphalt": 36750
+  },
+  "roads": [
+    {
+      "key": "167",
+      "name": "TURKEY CREEK ROAD",
+      "role": "gravel",
+      "lot": false,
+      "km": 1.667,
+      "median_abs_snap_m": 2.5,
+      "width_m_median": 6.0,
+      "decal_parts": 3
+    },
+    {
+      "key": "167-A",
+      "name": "OHV 24HR GENERATOR AREA ACCESS",
+      "role": "gravel",
+      "lot": false,
+      "km": 0.159,
+      "median_abs_snap_m": 0.0,
+      "width_m_median": 14.0,
+      "decal_parts": 1
+    },
+    {
+      "key": "167-B",
+      "name": "OHV PT F TRAIL ACCESS ROAD",
+      "role": "gravel",
+      "lot": false,
+      "km": 0.288,
+      "median_abs_snap_m": 1.0,
+      "width_m_median": 12.0,
+      "decal_parts": 1
+    },
+    {
+      "key": "167-C",
+      "name": "OHV PT F CAMPING AREA ACCESS",
+      "role": "gravel",
+      "lot": true,
+      "km": 0.171,
+      "median_abs_snap_m": 0.0,
+      "width_m_median": 12.0,
+      "decal_parts": 1
+    },
+    {
+      "key": "167-D",
+      "name": "MAYS CEMETERY ACCESS ROAD",
+      "role": "gravel",
+      "lot": false,
+      "km": 0.057,
+      "median_abs_snap_m": 0.0,
+      "width_m_median": 14.0,
+      "decal_parts": 1
+    },
+    {
+      "key": "167-D1",
+      "name": "OHV OVERFLOW/PARKING  AREA",
+      "role": "gravel",
+      "lot": true,
+      "km": 0.464,
+      "median_abs_snap_m": 1.0,
+      "width_m_median": 18.0,
+      "decal_parts": 1
+    },
+    {
+      "key": "167-D2",
+      "name": "OHV MAYS CAMPING AREA",
+      "role": "gravel",
+      "lot": true,
+      "km": 0.326,
+      "median_abs_snap_m": 0.0,
+      "width_m_median": 12.0,
+      "decal_parts": 1
+    },
+    {
+      "key": "167-E",
+      "name": "OHV PT 1 TRAIL ACCESS ROAD",
+      "role": "gravel",
+      "lot": false,
+      "km": 0.188,
+      "median_abs_snap_m": 3.0,
+      "width_m_median": 9.0,
+      "decal_parts": 1
+    },
+    {
+      "key": "343",
+      "name": "BOAT DOCK ROAD",
+      "role": "gravel",
+      "lot": false,
+      "km": 0.123,
+      "median_abs_snap_m": 7.0,
+      "width_m_median": 6.0,
+      "decal_parts": 2
+    },
+    {
+      "key": "413",
+      "name": "TURKEY CREEK CEMETERY ROAD",
+      "role": "gravel",
+      "lot": false,
+      "km": 0.114,
+      "median_abs_snap_m": 1.5,
+      "width_m_median": 6.0,
+      "decal_parts": 1
+    },
+    {
+      "key": "68/80-A",
+      "name": "FENTON LAKE ACCESS",
+      "role": "gravel",
+      "lot": false,
+      "km": 0.913,
+      "median_abs_snap_m": 3.0,
+      "width_m_median": 8.0,
+      "decal_parts": 1
+    },
+    {
+      "key": "68/80-A1",
+      "name": "F.L. RECREATION AREAS ACCESS",
+      "role": "gravel",
+      "lot": false,
+      "km": 0.196,
+      "median_abs_snap_m": 8.0,
+      "width_m_median": 14.0,
+      "decal_parts": 1
+    },
+    {
+      "key": "68/80-A2",
+      "name": "68/80-A2",
+      "role": "gravel",
+      "lot": false,
+      "km": 0.633,
+      "median_abs_snap_m": 3.0,
+      "width_m_median": 9.0,
+      "decal_parts": 2
+    },
+    {
+      "key": "68/80-A3",
+      "name": "F.L. BOAT RAMP ACCESS",
+      "role": "gravel",
+      "lot": false,
+      "km": 0.303,
+      "median_abs_snap_m": 0.0,
+      "width_m_median": 14.0,
+      "decal_parts": 1
+    },
+    {
+      "key": "68/80-A4",
+      "name": "68/80-A4",
+      "role": "gravel",
+      "lot": false,
+      "km": 0.091,
+      "median_abs_snap_m": 0.0,
+      "width_m_median": 6.0,
+      "decal_parts": 2
+    },
+    {
+      "key": "68/80-B",
+      "name": "ENGLISH HILL TRAILHEAD RD.",
+      "role": "gravel",
+      "lot": false,
+      "km": 0.065,
+      "median_abs_snap_m": 9.0,
+      "width_m_median": 6.0,
+      "decal_parts": 1
+    },
+    {
+      "key": "68/80-B1",
+      "name": "TURNER CEMETERY ACCESS",
+      "role": "gravel",
+      "lot": false,
+      "km": 0.054,
+      "median_abs_snap_m": 0.0,
+      "width_m_median": 6.0,
+      "decal_parts": 1
+    },
+    {
+      "key": "100",
+      "name": "Woodlands Trace",
+      "role": "paved",
+      "lot": false,
+      "km": 1.83,
+      "median_abs_snap_m": 0.0,
+      "width_m_median": 8.0,
+      "decal_parts": 1
+    },
+    {
+      "key": "US68",
+      "name": "Canton Road (US 68)",
+      "role": "paved",
+      "lot": false,
+      "km": 1.719,
+      "median_abs_snap_m": 0.0,
+      "width_m_median": 12.0,
+      "decal_parts": 5
+    }
+  ],
+  "gravel_decals": 48,
+  "gravel_cells": 88139,
+  "asphalt_cells": 36750,
+  "berm_max_m": 2.801,
+  "berm_cells": 211963,
+  "berm_clamped_cells": 26,
+  "edge": {
+    "west": {
+      "z_min": 0.08,
+      "z_max": 40.66,
+      "base": -1.92,
+      "height": 50.58
+    },
+    "east": {
+      "z_min": 20.25,
+      "z_max": 84.12,
+      "base": 18.25,
+      "height": 73.87
+    },
+    "south": {
+      "z_min": 0.08,
+      "z_max": 63.59,
+      "base": -1.92,
+      "height": 73.51
+    },
+    "north": {
+      "z_min": 11.48,
+      "z_max": 90.98,
+      "base": 9.48,
+      "height": 89.49
+    }
+  },
+  "forest": {
+    "removed": 122,
+    "lifted": 825,
+    "kept": 69878
+  },
+  "gravel_test": {
+    "x": 566.028,
+    "y": 3907.549,
+    "z": 6.011,
+    "dx": -4.517,
+    "dy": -2.119,
+    "width": 14.0,
+    "road": "68/80-A"
+  },
+  "edge_test": {
+    "x": 2504.0,
+    "y": 16.0,
+    "z": 32.372650146484375,
+    "berm_m": 2.395,
+    "edge_z": 31.458
+  },
+  "overview_camera": {
+    "ex": 2500.0,
+    "ey": 700.0,
+    "ez": 525.54,
+    "lx": 1600.0,
+    "ly": 2100.0,
+    "lz": 20.0
+  },
+  "interior_height_unchanged": true,
+  "repaint": "sand within 14 m of shore, mud beyond; grass where land cover is open and canopy is under 3 m"
+}

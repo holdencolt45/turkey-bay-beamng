@@ -1,0 +1,32 @@
+{
+  "list": "ponds",
+  "heading_deg": "degrees clockwise from +Y; 0 faces +Y, 90 faces +X",
+  "z": "ground + 0.6 m from the live terrain. The game recomputes it on load.",
+  "note": "12 m south of each pond outline, facing north.",
+  "spots": [
+    {
+      "name": "P1",
+      "x": 2702.2,
+      "y": 3319.4,
+      "heading": 0.0,
+      "z": 86.37,
+      "label": "P1 pin pond (south)"
+    },
+    {
+      "name": "P2",
+      "x": 2755.0,
+      "y": 3369.7,
+      "heading": 0.0,
+      "z": 82.97,
+      "label": "P2 east pond (island)"
+    },
+    {
+      "name": "P3",
+      "x": 2682.1,
+      "y": 3376.4,
+      "heading": 0.0,
+      "z": 87.26,
+      "label": "P3 west pond (dark)"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "list": "bluffs",
+  "heading_deg": "degrees clockwise from +Y; 0 faces +Y, 90 faces +X",
+  "z": "ground + 0.6 m from the live terrain. The game recomputes it on load.",
+  "note": "Top 10 bluffs by height_max_m. 12 m upslope of the crest, facing downhill.",
+  "spots": [
+    {
+      "name": "L0291",
+      "x": 3062.46,
+      "y": 3675.96,
+      "heading": 237.0,
+      "z": 61.66,
+      "height_max_m": 4.5,
+      "crest_x": 3052.39,
+      "crest_y": 3669.42
+    },
+    {
+      "name": "L0121",
+      "x": 3985.37,
+      "y": 3910.12,
+      "heading": 351.9,
+      "z": 61.23,
+      "height_max_m": 4.09,
+      "crest_x": 3983.68,
+      "crest_y": 3922.0
+    },
+    {
+      "name": "L0326",
+      "x": 3835.62,
+      "y": 2898.59,
+      "heading": 135.7,
+      "z": 41.88,
+      "height_max_m": 3.91,
+      "crest_x": 3844.0,
+      "crest_y": 2890.0
+    },
+    {
+      "name": "L0030",
+      "x": 2681.66,
+      "y": 3955.93,
+      "heading": 213.0,
+      "z": 72.11,
+      "height_max_m": 3.91,
+      "crest_x": 2675.13,
+      "crest_y": 3945.87
+    },
+    {
+      "name": "L0470",
+      "x": 1527.14,
+      "y": 306.04,
+      "heading": 129.7,
+      "z": 8.24,
+      "height_max_m": 3.87,
+      "crest_x": 1536.37,
+      "crest_y": 298.37
+    },
+    {
+      "name": "L0131",
+      "x": 3719.65,
+      "y": 970.44,
+      "heading": 222.4,
+      "z": 31.7,
+      "height_max_m": 3.86,
+      "crest_x": 3711.56,
+      "crest_y": 961.58
+    },
+    {
+      "name": "L0042",
+      "x": 2726.76,
+      "y": 3949.01,
+      "heading": 209.7,
+      "z": 79.58,
+      "height_max_m": 3.83,
+      "crest_x": 2720.82,
+      "crest_y": 3938.59
+    },
+    {
+      "name": "L0389",
+      "x": 3471.77,
+      "y": 3881.32,
+      "heading": 44.0,
+      "z": 63.61,
+      "height_max_m": 3.81,
+      "crest_x": 3480.1,
+      "crest_y": 3889.95
+    },
+    {
+      "name": "L0336",
+      "x": 3542.13,
+      "y": 2831.63,
+      "heading": 149.3,
+      "z": 35.39,
+      "height_max_m": 3.75,
+      "crest_x": 3548.26,
+      "crest_y": 2821.31
+    },
+    {
+      "name": "L0496",
+      "x": 3815.89,
+      "y": 2349.05,
+      "heading": 244.0,
+      "z": 28.84,
+      "height_max_m": 3.73,
+      "crest_x": 3805.11,
+      "crest_y": 2343.79
+    }
+  ]
+}

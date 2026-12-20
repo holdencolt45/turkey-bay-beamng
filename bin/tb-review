@@ -1,0 +1,194 @@
+#!/usr/bin/env bash
+# Open Turkey Bay on a review spot list.
+#   tb-review fords|ponds|bluffs|boulders
+#   tb-review                  turn review mode off (does not launch the game)
+#   tb-review fords --headless test off the desktop (gamescope headless)
+# Ctrl+Right next spot, Ctrl+Left previous spot.
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
+LIST_DIR="$ROOT/review"
+USER_DIR="$HOME/.local/share/Steam/steamapps/compatdata/284160/pfx/drive_c/users/steamuser/AppData/Local/BeamNG/BeamNG.drive/current"
+SPOTS="$USER_DIR/settings/turkey_bay_review_spots.json"
+GAME_DIR="$HOME/.local/share/Steam/steamapps/common/BeamNG.drive"
+PROTON="$HOME/.local/share/Steam/compatibilitytools.d/Proton-GE Latest/proton"
+COMPAT="$HOME/.local/share/Steam/steamapps/compatdata/284160"
+STEAM_ROOT="$HOME/.local/share/Steam"
+# Parent of current/ is the version folder. The ini sits next to that folder.
+INI="$(readlink -f "$USER_DIR/../../BeamNG.drive.ini")"
+
+REL_SETTINGS=(
+  settings/settings.json
+  settings/imgui.ini
+  settings/game-settings.json
+  settings/cloud/settings.json
+  settings/cloud/gameplay_stat.json
+)
+
+usage() {
+  echo "Usage: tb-review [fords|ponds|bluffs|boulders] [--headless]" >&2
+  echo "No list turns review mode off and does not launch the game." >&2
+  exit 2
+}
+
+beamng_pids() {
+  ps -eo pid,args | awk '/BeamNG\.drive(\.x64)?\.exe/ && !/awk/ { print $1 }'
+}
+
+disarm() {
+  if [[ -f "$SPOTS" ]]; then
+    local dest="$ROOT/backups/review-spots-$(date +%Y%m%d-%H%M%S).json"
+    mkdir -p "$ROOT/backups"
+    mv "$SPOTS" "$dest"
+    echo "Review mode off. Moved the spots file to $dest"
+  else
+    echo "Review mode off."
+  fi
+}
+
+arm_list() {
+  local src="$1"
+  local probe="$2"
+  mkdir -p "$(dirname "$SPOTS")"
+  python3 - "$src" "$SPOTS" "$probe" <<'PY'
+import json, sys
+src, dest, probe = sys.argv[1:]
+data = json.loads(open(src, encoding="utf-8").read())
+if probe == "1":
+    data["probe"] = True
+else:
+    data.pop("probe", None)
+open(dest, "w", encoding="utf-8").write(json.dumps(data, indent=2) + "\n")
+PY
+  echo "Armed $LIST -> $SPOTS"
+}
+
+LIST=""
+HEADLESS=0
+for arg in "$@"; do
+  case "$arg" in
+    --headless) HEADLESS=1 ;;
+    -h|--help) usage ;;
+    fords|ponds|bluffs|boulders) LIST="$arg" ;;
+    *)
+      echo "Unknown argument: $arg" >&2
+      usage
+      ;;
+  esac
+done
+
+if [[ -z "$LIST" ]]; then
+  if [[ "$HEADLESS" == 1 ]]; then
+    echo "A headless run needs a list name." >&2
+    usage
+  fi
+  disarm
+  exit 0
+fi
+
+SRC="$LIST_DIR/$LIST.json"
+if [[ ! -f "$SRC" ]]; then
+  echo "Missing $SRC" >&2
+  echo "Generate lists with: python3 $ROOT/src/15_review_spots.py" >&2
+  exit 1
+fi
+
+if [[ "$HEADLESS" != 1 ]]; then
+  arm_list "$SRC" 0
+  if [[ -n "$(beamng_pids)" ]]; then
+    echo "BeamNG is already open. The list is armed. Reload Turkey Bay to hop spots."
+    echo "Ctrl+Right next, Ctrl+Left previous. 'tb-review' with no list turns this off."
+    exit 0
+  fi
+  echo "Launching Turkey Bay via Steam."
+  exec steam -applaunch 284160 -level turkey_bay
+fi
+
+# Headless proof run. Stays off the desktop.
+if [[ -n "$(beamng_pids)" ]]; then
+  echo "BeamNG is open. Asking to close it in 60 seconds."
+  WAYLAND_DISPLAY="${WAYLAND_DISPLAY:-wayland-0}" DISPLAY="${DISPLAY:-:0}" \
+    kdialog --title "Turkey Bay build" \
+    --msgbox "The Turkey Bay review test needs the game. BeamNG will close in 60 seconds." &
+  sleep 60
+  pids="$(beamng_pids)"
+  if [[ -n "$pids" ]]; then
+    # shellcheck disable=SC2086
+    kill -TERM $pids || true
+    for _ in 1 2 3 4 5 6 7 8 9 10; do
+      sleep 2
+      [[ -z "$(beamng_pids)" ]] && break
+    done
+  fi
+  if [[ -n "$(beamng_pids)" ]]; then
+    echo "BeamNG did not exit. Leaving it alone." >&2
+    exit 1
+  fi
+fi
+
+arm_list "$SRC" 1
+
+STAMP="$(date +%Y%m%d-%H%M%S)"
+SNAP="$ROOT/backups/pre-review-test-$STAMP"
+mkdir -p "$SNAP"
+for rel in "${REL_SETTINGS[@]}"; do
+  if [[ -f "$USER_DIR/$rel" ]]; then
+    mkdir -p "$SNAP/$(dirname "$rel")"
+    cp -a "$USER_DIR/$rel" "$SNAP/$rel"
+  fi
+done
+if [[ -f "$INI" ]]; then
+  cp -a "$INI" "$SNAP/BeamNG.drive.ini"
+fi
+
+restore_settings() {
+  local rel
+  for rel in "${REL_SETTINGS[@]}"; do
+    if [[ -f "$SNAP/$rel" ]]; then
+      cp -a "$SNAP/$rel" "$USER_DIR/$rel"
+      if cmp -s "$SNAP/$rel" "$USER_DIR/$rel"; then
+        echo "settings restored $rel"
+      else
+        echo "settings DIFFER $rel" >&2
+      fi
+    fi
+  done
+  if [[ -f "$SNAP/BeamNG.drive.ini" ]]; then
+    cp -a "$SNAP/BeamNG.drive.ini" "$INI"
+    if cmp -s "$SNAP/BeamNG.drive.ini" "$INI"; then
+      echo "settings restored BeamNG.drive.ini"
+    else
+      echo "settings DIFFER BeamNG.drive.ini" >&2
+    fi
+  fi
+}
+
+cleanup() {
+  local status=$?
+  trap - EXIT
+  restore_settings
+  if [[ -f "$SPOTS" ]]; then
+    mkdir -p "$ROOT/backups"
+    mv "$SPOTS" "$ROOT/backups/review-spots-probe-$STAMP.json"
+    echo "Moved the probe spots file aside so a normal launch stays normal."
+  fi
+  exit "$status"
+}
+trap cleanup EXIT
+
+export STEAM_COMPAT_DATA_PATH="$COMPAT"
+export STEAM_COMPAT_CLIENT_INSTALL_PATH="$STEAM_ROOT"
+export STEAM_COMPAT_LIBRARY_PATHS="$STEAM_ROOT/steamapps"
+export SteamAppId=284160
+export SteamGameId=284160
+
+cd "$GAME_DIR"
+set +e
+timeout --foreground 600 \
+  gamescope -w 1920 -h 1080 -W 1920 -H 1080 --backend headless -- \
+  "$PROTON" run "$GAME_DIR/BeamNG.drive.exe" \
+  -gfx d3d12 -nogfxgpudriven -level turkey_bay -vehicleConfig pickup/d15_4wd_A.pc
+status=$?
+set -e
+echo "game exit $status"
+exit "$status"

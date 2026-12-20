@@ -18,24 +18,16 @@ import zipfile
 from collections import defaultdict
 from pathlib import Path
 
+from common import ROOT, beamng_game, beamng_level, display_path
+
 import numpy as np
 import rasterio
 from PIL import Image
 
-ROOT = Path("/home/jorby/Projects/beamng-turkey-bay")
-LEVEL = Path(
-    "/home/jorby/.local/share/Steam/steamapps/compatdata/284160/pfx/"
-    "drive_c/users/steamuser/AppData/Local/BeamNG/BeamNG.drive/current/"
-    "mods/unpacked/turkey_bay/levels/turkey_bay"
-)
-ECU_ZIP = Path(
-    "/home/jorby/.local/share/Steam/steamapps/common/BeamNG.drive/"
-    "content/levels/east_coast_usa.zip"
-)
-JUNGLE_ZIP = Path(
-    "/home/jorby/.local/share/Steam/steamapps/common/BeamNG.drive/"
-    "content/levels/jungle_rock_island.zip"
-)
+LEVEL = beamng_level()
+GAME = beamng_game()
+ECU_ZIP = GAME / "content/levels/east_coast_usa.zip"
+JUNGLE_ZIP = GAME / "content/levels/jungle_rock_island.zip"
 
 SIZE = 4096
 MAX_HEIGHT = 91.0
@@ -417,7 +409,7 @@ def write_depth(path: Path, z: np.ndarray, water: np.ndarray) -> dict:
     if check.mode != "L" or check.size != (SIZE, SIZE):
         raise SystemExit(f"depth png mode={check.mode} size={check.size}")
     return {
-        "file": str(path),
+        "file": display_path(path),
         "mode": check.mode,
         "size": list(check.size),
         "min": int(pix.min()),
@@ -861,7 +853,7 @@ def main() -> None:
         depth_path = LEVEL / "theTerrain.ter.depth.png"
         depth_img = np.array(Image.open(depth_path))
         depth_info = {
-            "file": str(depth_path),
+            "file": display_path(depth_path),
             "mode": "L",
             "size": [int(depth_img.shape[1]), int(depth_img.shape[0])],
             "min": int(depth_img.min()),

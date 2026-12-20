@@ -16,18 +16,15 @@ import uuid
 import zipfile
 from pathlib import Path
 
+from common import ROOT, beamng_game, beamng_level, display_path
+
 import numpy as np
 import rasterio
 from PIL import Image
 from scipy import ndimage
 
-ROOT = Path("/home/jorby/Projects/beamng-turkey-bay")
-LEVEL = Path(
-    "/home/jorby/.local/share/Steam/steamapps/compatdata/284160/pfx/"
-    "drive_c/users/steamuser/AppData/Local/BeamNG/BeamNG.drive/current/"
-    "mods/unpacked/turkey_bay/levels/turkey_bay"
-)
-GAME = Path("/home/jorby/.local/share/Steam/steamapps/common/BeamNG.drive")
+LEVEL = beamng_level()
+GAME = beamng_game()
 JUNGLE_ZIP = GAME / "content/levels/jungle_rock_island.zip"
 
 SIZE = 4096
@@ -749,7 +746,7 @@ def write_info() -> None:
             "Turkey Bay OHV Area, Land Between the Lakes, Kentucky. "
             "Ground from USGS and KyFromAbove lidar, NAVD88. "
             "Color from NAIP 2022. Trail lines from the USFS OHV map. "
-            "Trail widths from lidar benches and AllTrails ride overlaps."
+            "Trail widths from lidar benches and ride GPS overlaps."
         ),
         "authors": "Turkey Bay OHV project",
         "defaultSpawnPointName": "spawn_main_trail",
@@ -924,7 +921,7 @@ def main() -> None:
         "scene": scene,
         "spawn": spawn,
         "cameras": cams["cameras"],
-        "level": str(LEVEL),
+        "level": display_path(LEVEL),
     }
     out = ROOT / "src/pass2a_build_stats.json"
     out.write_text(json.dumps(stats, indent=2) + "\n")

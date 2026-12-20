@@ -536,7 +536,7 @@ def main():
             ),
             layer(
                 "rides",
-                "Holden's rides",
+                "Ride tracks",
                 bool(rides_file),
                 "lines",
                 True,

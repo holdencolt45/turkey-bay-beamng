@@ -1,0 +1,18 @@
+{
+  "turkeyBay_review_next": {
+    "cat": "gameplay",
+    "order": 210,
+    "ctx": "tlua",
+    "onDown": "if extensions.turkeyBay_review then extensions.turkeyBay_review.nextSpot() end",
+    "title": "Turkey Bay next review spot",
+    "desc": "Move to the next Turkey Bay review spot"
+  },
+  "turkeyBay_review_prev": {
+    "cat": "gameplay",
+    "order": 211,
+    "ctx": "tlua",
+    "onDown": "if extensions.turkeyBay_review then extensions.turkeyBay_review.prevSpot() end",
+    "title": "Turkey Bay previous review spot",
+    "desc": "Move to the previous Turkey Bay review spot"
+  }
+}

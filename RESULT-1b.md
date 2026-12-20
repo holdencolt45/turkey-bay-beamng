@@ -1,6 +1,6 @@
 # Turkey Bay OHV, pass 1b
 
-Trees and trail width come from the same 4096 m square as pass 1 (NAD83 / UTM zone 16N, southwest corner 400793 E, 4066575 N). The canopy is the KyFromAbove Phase 2 lidar point cloud. The statewide first-return DSM was set aside because Kentucky's notes say it breaks up on the Land Between the Lakes water, and the 16 point-cloud tiles for this square are only 1.27 GB, so they were streamed one tile at a time. They are the same leaf-off flight as the pass-1 DEM (5 December 2019 through 6 March 2020). Ground points sit on that DEM with a median difference of about 1 mm. Pass-1 files were left as they are. AllTrails rides were not read. BeamNG was not opened.
+Trees and trail width come from the same 4096 m square as pass 1 (NAD83 / UTM zone 16N, southwest corner 400793 E, 4066575 N). The canopy is the KyFromAbove Phase 2 lidar point cloud. The statewide first-return DSM was set aside because Kentucky's notes say it breaks up on the Land Between the Lakes water, and the 16 point-cloud tiles for this square are only 1.27 GB, so they were streamed one tile at a time. They are the same leaf-off flight as the pass-1 DEM (5 December 2019 through 6 March 2020). Ground points sit on that DEM with a median difference of about 1 mm. Pass-1 files were left as they are. Ride GPS files were not read. BeamNG was not opened.
 
 ## Files
 

@@ -93,25 +93,21 @@
     },
     {
       "id": "rides",
-      "label": "Holden's rides (7)",
-      "available": true,
+      "label": "Ride tracks",
+      "available": false,
       "kind": "lines",
-      "on": true,
+      "on": false,
       "color": "#3dff8a",
-      "note": "",
-      "file": "assets/rides.json",
-      "count": 7
+      "note": "Ride GPS is not in this repository."
     },
     {
       "id": "offtrail",
-      "label": "Off-trail reference (192)",
-      "available": true,
+      "label": "Off-trail reference",
+      "available": false,
       "kind": "lines",
       "on": false,
       "color": "#ff4ad8",
-      "note": "",
-      "file": "assets/offtrail.json",
-      "count": 192
+      "note": "Off-trail GPS is not in this repository."
     }
   ]
 }

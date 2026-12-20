@@ -1,0 +1,118 @@
+{
+  "list": "fords",
+  "heading_deg": "degrees clockwise from +Y; 0 faces +Y, 90 faces +X",
+  "z": "ground + 0.6 m from the live terrain. The game recomputes it on load.",
+  "note": "Pass 7 fords, on the road centerline, facing along the road.",
+  "spots": [
+    {
+      "name": "X096",
+      "x": 1469.4,
+      "y": 2744.96,
+      "heading": 271.3,
+      "z": 18.23,
+      "road": "tb_ohv_00526",
+      "csv_x": 1469.4,
+      "csv_y": 2745.0,
+      "snap_m": 0.04
+    },
+    {
+      "name": "X138",
+      "x": 1696.69,
+      "y": 2025.34,
+      "heading": 255.5,
+      "z": 11.59,
+      "road": "tb_ohv_00747",
+      "csv_x": 1696.7,
+      "csv_y": 2025.3,
+      "snap_m": 0.04
+    },
+    {
+      "name": "X192",
+      "x": 1883.83,
+      "y": 2210.19,
+      "heading": 198.0,
+      "z": 17.23,
+      "road": "tb_ohv_00119",
+      "csv_x": 1883.8,
+      "csv_y": 2210.2,
+      "snap_m": 0.04
+    },
+    {
+      "name": "X214",
+      "x": 1985.5,
+      "y": 3085.94,
+      "heading": 95.2,
+      "z": 29.76,
+      "road": "tb_main_00043",
+      "csv_x": 1985.5,
+      "csv_y": 3085.9,
+      "snap_m": 0.04
+    },
+    {
+      "name": "X275",
+      "x": 2239.3,
+      "y": 1077.0,
+      "heading": 47.4,
+      "z": 13.55,
+      "road": "tb_main_00006",
+      "csv_x": 2239.3,
+      "csv_y": 1077.0,
+      "snap_m": 0.01
+    },
+    {
+      "name": "X321",
+      "x": 2388.92,
+      "y": 1712.94,
+      "heading": 118.5,
+      "z": 40.58,
+      "road": "tb_ohv_00686",
+      "csv_x": 2388.9,
+      "csv_y": 1712.9,
+      "snap_m": 0.05
+    },
+    {
+      "name": "X345",
+      "x": 2461.3,
+      "y": 3554.16,
+      "heading": 270.7,
+      "z": 63.38,
+      "road": "tb_ohv_00462",
+      "csv_x": 2461.3,
+      "csv_y": 3554.2,
+      "snap_m": 0.04
+    },
+    {
+      "name": "X421",
+      "x": 2806.46,
+      "y": 2035.61,
+      "heading": 196.3,
+      "z": 48.1,
+      "road": "tb_ohv_00799",
+      "csv_x": 2806.5,
+      "csv_y": 2035.6,
+      "snap_m": 0.05
+    },
+    {
+      "name": "X549",
+      "x": 3437.46,
+      "y": 3458.8,
+      "heading": 186.4,
+      "z": 44.01,
+      "road": "tb_main_00063",
+      "csv_x": 3437.5,
+      "csv_y": 3458.8,
+      "snap_m": 0.04
+    },
+    {
+      "name": "X591",
+      "x": 2309.15,
+      "y": 1464.29,
+      "heading": 43.9,
+      "z": 24.89,
+      "road": "tb_main_00010",
+      "csv_x": 2310.8,
+      "csv_y": 1462.7,
+      "snap_m": 2.29
+    }
+  ]
+}

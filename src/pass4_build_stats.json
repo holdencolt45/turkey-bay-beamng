@@ -1,0 +1,79 @@
+{
+  "shore_restored_cells": 159824,
+  "water_z_m": 1.052,
+  "water_ft": 354.5,
+  "summer_z_m": 2.423,
+  "tree_line_ft": 357.0,
+  "bathymetry": {
+    "carve_cells": 2946059,
+    "toe_kept": 494,
+    "depth_max_m": 17.64,
+    "bay_median_m": 7.85,
+    "bay_cells": 863556,
+    "channel_median_m": 17.34,
+    "channel_cells": 112407,
+    "contour_depth_m": 5.94,
+    "contour_dist_m": 27.0,
+    "terrain_position_z": -20.0,
+    "max_height_out": 112.0,
+    "locked_roundtrip_m": 0.00082
+  },
+  "layers": {
+    "before": {
+      "tb_forest_floor": 11986916,
+      "tb_grass": 834939,
+      "tb_dirt": 131236,
+      "tb_gravel": 87036,
+      "tb_rock": 43,
+      "tb_packed_trail": 597121,
+      "tb_sand": 154592,
+      "tb_mud": 2948583,
+      "tb_asphalt": 36750
+    },
+    "after": {
+      "tb_forest_floor": 12015684,
+      "tb_grass": 824456,
+      "tb_dirt": 31467,
+      "tb_gravel": 44105,
+      "tb_rock": 16,
+      "tb_packed_trail": 597121,
+      "tb_sand": 60026,
+      "tb_mud": 3021073,
+      "tb_asphalt": 36750,
+      "tb_shore_gravel": 113328,
+      "tb_clay": 33190
+    },
+    "shore_cells": 282393,
+    "shore_below_357": 194648,
+    "dirt_near_trail": 42249,
+    "dirt_scars": 8061,
+    "lot_extra": 3184,
+    "gravel_cells": 44105
+  },
+  "depth_png": {
+    "wet": 2946533,
+    "min": 0,
+    "black_equals_m": 1.0
+  },
+  "trees": {
+    "removed": 21,
+    "kept": 69857
+  },
+  "shore_test": {
+    "x": 931.0,
+    "y": 1867.0,
+    "z": 1.92626953125,
+    "tx": 0.9771252812474909,
+    "ty": -0.21266448868349339,
+    "mat": "tb_shore_gravel",
+    "expect": "GRAVEL",
+    "dist_wet": 9.219544457292887,
+    "width": 14.876398706785267
+  },
+  "grass_test": {
+    "x": 2264.0,
+    "y": 872.0,
+    "z": 19.046875
+  },
+  "chart": "USACE Nashville small-craft chart 7 (TN7.pdf), Kentucky Lake, project pool elevation 359 ft. Downloaded from kentuckylake.com. Georeferenced from the printed graticule. The lidar shore matches the chart shore. No spot soundings are printed on the east-shore bay between the US 68 bridge and mile 44. The 335 ft bottom contour is about 27 m offshore. The channel is the mile 41-44 sailing line. Channel depth is not printed on the chart, so the thalweg depth is an estimate."
+}

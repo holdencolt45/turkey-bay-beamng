@@ -1,0 +1,269 @@
+{
+  "offset_before": {
+    "median": 0.94,
+    "p90": 4.27,
+    "max": 13.78
+  },
+  "offset_after": {
+    "median": 0.0,
+    "p90": 2.67,
+    "max": 10.48
+  },
+  "offset_applied": {
+    "median": 0.17,
+    "p90": 2.27,
+    "max": 13.78
+  },
+  "stretches_over_4m": [
+    {
+      "s0": 66.0,
+      "s1": 144.0,
+      "max_m": 13.78,
+      "abs_max_m": 13.78,
+      "x": 2236.6,
+      "y": 682.8
+    },
+    {
+      "s0": 488.0,
+      "s1": 500.0,
+      "max_m": 7.56,
+      "abs_max_m": 7.56,
+      "x": 2241.8,
+      "y": 1064.9
+    },
+    {
+      "s0": 1608.0,
+      "s1": 1620.0,
+      "max_m": -6.67,
+      "abs_max_m": 6.67,
+      "x": 2157.3,
+      "y": 2059.0
+    },
+    {
+      "s0": 1816.0,
+      "s1": 1842.0,
+      "max_m": -6.44,
+      "abs_max_m": 6.44,
+      "x": 1976.1,
+      "y": 2134.2
+    },
+    {
+      "s0": 2790.0,
+      "s1": 2808.0,
+      "max_m": 5.28,
+      "abs_max_m": 5.28,
+      "x": 1153.3,
+      "y": 2267.5
+    },
+    {
+      "s0": 3058.0,
+      "s1": 3070.0,
+      "max_m": 5.83,
+      "abs_max_m": 5.83,
+      "x": 1278.4,
+      "y": 2499.2
+    },
+    {
+      "s0": 4844.0,
+      "s1": 4844.0,
+      "max_m": 4.0,
+      "abs_max_m": 4.0,
+      "x": 2670.0,
+      "y": 3320.0
+    },
+    {
+      "s0": 4884.0,
+      "s1": 4888.0,
+      "max_m": 4.44,
+      "abs_max_m": 4.44,
+      "x": 2710.8,
+      "y": 3323.8
+    },
+    {
+      "s0": 5514.0,
+      "s1": 5530.0,
+      "max_m": -6.5,
+      "abs_max_m": 6.5,
+      "x": 3159.0,
+      "y": 3553.9
+    },
+    {
+      "s0": 5728.0,
+      "s1": 5780.0,
+      "max_m": 6.0,
+      "abs_max_m": 6.0,
+      "x": 3349.4,
+      "y": 3595.7
+    },
+    {
+      "s0": 5902.0,
+      "s1": 5908.0,
+      "max_m": -7.17,
+      "abs_max_m": 7.17,
+      "x": 3445.4,
+      "y": 3461.7
+    },
+    {
+      "s0": 5958.0,
+      "s1": 6038.0,
+      "max_m": -7.0,
+      "abs_max_m": 7.0,
+      "x": 3500.5,
+      "y": 3420.9
+    },
+    {
+      "s0": 6100.0,
+      "s1": 6130.0,
+      "max_m": -6.17,
+      "abs_max_m": 6.17,
+      "x": 3536.8,
+      "y": 3296.2
+    },
+    {
+      "s0": 6282.0,
+      "s1": 6314.0,
+      "max_m": 6.22,
+      "abs_max_m": 6.22,
+      "x": 3553.5,
+      "y": 3122.7
+    },
+    {
+      "s0": 8436.0,
+      "s1": 8442.0,
+      "max_m": 5.0,
+      "abs_max_m": 5.0,
+      "x": 3465.9,
+      "y": 1174.4
+    },
+    {
+      "s0": 8670.0,
+      "s1": 8704.0,
+      "max_m": 6.35,
+      "abs_max_m": 6.35,
+      "x": 3264.5,
+      "y": 1013.9
+    }
+  ],
+  "qa": {
+    "label": "YQMYM01",
+    "nodes": 4363,
+    "left_square": 0,
+    "jump_frac": 0.00206,
+    "jump_nodes": 9,
+    "ok": true
+  },
+  "cells": {
+    "tread_restore": 1367,
+    "new_tread": 79948,
+    "pond_beds": 5135,
+    "max_abs_dz": 2.299,
+    "median_tread_abs_dz": 0.091,
+    "tread_at_cap": 18056
+  },
+  "layers_before": {
+    "tb_forest_floor": 12015684,
+    "tb_grass": 824456,
+    "tb_dirt": 31467,
+    "tb_gravel": 44105,
+    "tb_rock": 16,
+    "tb_packed_trail": 597121,
+    "tb_sand": 60026,
+    "tb_mud": 3021073,
+    "tb_asphalt": 36750,
+    "tb_shore_gravel": 113328,
+    "tb_clay": 33190
+  },
+  "layers_after": {
+    "tb_forest_floor": 12005821,
+    "tb_grass": 823750,
+    "tb_dirt": 30910,
+    "tb_gravel": 89862,
+    "tb_rock": 16,
+    "tb_packed_trail": 556746,
+    "tb_sand": 60026,
+    "tb_mud": 3026817,
+    "tb_asphalt": 36750,
+    "tb_shore_gravel": 113328,
+    "tb_clay": 33190
+  },
+  "packed_recode": 1686,
+  "ponds": {
+    "P1": {
+      "cells": 1214,
+      "max_abs_dz": 2.299,
+      "area_m2": 1311,
+      "world_z": 86.79,
+      "navd88": 193.79,
+      "blocks": 3,
+      "max_depth": 2.0,
+      "min_depth": 0.355,
+      "island": 93,
+      "inside": 1307,
+      "cover_cells": [
+        1198,
+        1307
+      ],
+      "spill_cells": 4
+    },
+    "P2": {
+      "cells": 2652,
+      "max_abs_dz": 2.268,
+      "area_m2": 2802,
+      "world_z": 86.58,
+      "navd88": 193.58,
+      "blocks": 3,
+      "max_depth": 2.0,
+      "min_depth": 0.356,
+      "island": 147,
+      "inside": 2799,
+      "cover_cells": [
+        2657,
+        2799
+      ],
+      "spill_cells": 3
+    },
+    "P3": {
+      "cells": 1269,
+      "max_abs_dz": 1.485,
+      "area_m2": 1365,
+      "world_z": 86.0,
+      "navd88": 193.0,
+      "blocks": 4,
+      "max_depth": 1.2,
+      "min_depth": 0.369,
+      "island": 94,
+      "inside": 1363,
+      "cover_cells": [
+        1242,
+        1363
+      ],
+      "spill_cells": 5
+    }
+  },
+  "trees": {
+    "removed": 218,
+    "kept": 69639
+  },
+  "decals": {
+    "ohv_removed": 47,
+    "main_added": 93,
+    "gravel_added": 25
+  },
+  "water_blocks": 10,
+  "test": {
+    "road_xy": [
+      2222.36,
+      689.55
+    ],
+    "road2_xy": [
+      3507.34,
+      3401.2
+    ],
+    "road2_off_m": -5.89,
+    "spawn_z": 3.827,
+    "pond_deep_xy": [
+      2740.0,
+      3408.0
+    ]
+  }
+}

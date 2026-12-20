@@ -57,3 +57,32 @@ data/processed/trail_usage.geojson
 
 # Personal ride details (dates, activity names, per-ride usage)
 RESULT-rides.md
+rides_clipped*
+ride_offtrail*
+rides_summary*
+trail_usage.*
+
+# Reference photos (not ours to redistribute)
+reference/
+
+# Internal prompts, local AI notes, and this prep report
+prompt-*.md
+LOCAL-AI.md
+RESULT-public-prep.md
+PUBLIC_PREP_DONE
+
+# Internal session logs that name rides or list where ride GPS matched.
+# Other RESULT-*.md build notes stay available to commit.
+RESULT-cutthroughs.md
+
+# Level build staging and QA renders
+build/
+qa-*
+
+# BeamNG replays
+*.rpl
+
+# Cut-through outputs include matches_ride and a score fit to ride GPS.
+# The originals stay on disk. The directory rule also covers score.npy.
+data/processed/cutthroughs/
+data/processed/cutthroughs/score.npy

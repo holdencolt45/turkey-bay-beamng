@@ -1,0 +1,6 @@
+{
+  "bindings": [
+    {"control": "ctrl right", "action": "turkeyBay_review_next"},
+    {"control": "ctrl left", "action": "turkeyBay_review_prev"}
+  ]
+}

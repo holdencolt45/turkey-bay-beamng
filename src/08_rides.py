@@ -1,5 +1,6 @@
-"""Clip Holden's AllTrails rides and compare them with the official network.
+"""Clip ride GPS tracks and compare them with the official network.
 
+GPX input is a command-line path or glob, $TURKEY_BAY_GPX, or data/raw/rides/*.gpx.
 The OHV boundary, the 100 m buffer, and the trail match all use EPSG:26916.
 Southwest terrain origin is the same point as pass 1 (400793 E, 4066575 N).
 
@@ -9,8 +10,10 @@ Nothing in this step is added to trails_and_roads, trails_attrs, or the level.
 """
 
 import csv
+import glob
 import json
 import math
+import os
 import sys
 import xml.etree.ElementTree as ET
 from collections import defaultdict
@@ -26,7 +29,7 @@ from shapely import STRtree
 from shapely.geometry import LineString, Point, mapping
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import EPSG, ORIGIN_E, ORIGIN_N, PROCESSED, RAW
+from common import EPSG, ORIGIN_E, ORIGIN_N, PROCESSED, RAW, ROOT
 
 M_PER_MI = 1609.344
 BUFFER_M = 100.0
@@ -52,12 +55,75 @@ BIN_M = 10.0
 
 NS = {"g": "http://www.topografix.com/GPX/1/1"}
 TRAIL_HIGHWAYS = {"track", "path", "cycleway", ""}
-GPX_FILES = [
-    RAW / "alltrails" / "Afternoon_ohvoff_road_drive3.gpx",
-    RAW / "alltrails" / "Morning_ohvoff_road_drive.gpx",
-    RAW / "alltrails" / "Afternoon_ohvoff_road_drive2.gpx",
-    RAW / "alltrails" / "Evening_ohvoff_road_drive.gpx",
-]
+
+
+def expand_gpx_spec(spec):
+    """One path, directory, or glob. Directories contribute their *.gpx files."""
+    spec = os.path.expanduser(str(spec).strip())
+    if not spec:
+        return []
+    raw = Path(spec)
+    options = [raw] if raw.is_absolute() else [ROOT / spec, raw]
+    seen = []
+    for candidate in options:
+        text = str(candidate)
+        if text in seen:
+            continue
+        seen.append(text)
+        if any(ch in text for ch in "*?["):
+            matches = [Path(item) for item in sorted(glob.glob(text))]
+            if matches:
+                return matches
+            continue
+        if candidate.is_dir():
+            return sorted(item for item in candidate.glob("*.gpx") if item.is_file())
+        if candidate.is_file():
+            return [candidate]
+    return []
+
+
+def gpx_paths(argv=None):
+    """Tracks to clip.
+
+    Positional arguments are files, directories, or globs. With no arguments,
+    $TURKEY_BAY_GPX is used (os.pathsep-separated). Otherwise the default is
+    data/raw/rides/*.gpx. If that matches nothing, any *.gpx one directory
+    under data/raw is used, so a local raw tree still runs.
+    """
+    if argv is None:
+        argv = sys.argv[1:]
+    env = os.environ.get("TURKEY_BAY_GPX", "")
+    if argv:
+        specs = list(argv)
+        fallback = False
+    elif env.strip():
+        specs = [part for part in env.split(os.pathsep) if part.strip()]
+        fallback = False
+    else:
+        specs = [str(RAW / "rides" / "*.gpx")]
+        fallback = True
+    found = []
+    seen = set()
+    for spec in specs:
+        for path in expand_gpx_spec(spec):
+            key = str(path.resolve()) if path.exists() else str(path)
+            if key not in seen:
+                seen.add(key)
+                found.append(path)
+    if fallback and not found:
+        for path in sorted(RAW.glob("*/*.gpx")):
+            if not path.is_file():
+                continue
+            key = str(path.resolve())
+            if key not in seen:
+                seen.add(key)
+                found.append(path)
+    if not found:
+        raise SystemExit(
+            "No GPX tracks. Pass paths or globs, set TURKEY_BAY_GPX, "
+            "or put files in data/raw/rides/*.gpx."
+        )
+    return found
 
 
 @dataclass
@@ -159,7 +225,7 @@ def load_gpx(path):
 def drop_spikes(seg):
     """Drop a point that jumps away and comes back. Mark gaps we should not connect.
 
-    Highway speed on the drive home stays. A step is a gap when it is faster
+    Fast samples stay in the raw track. A step is a gap when it is faster
     than 40 m/s, or when a long time gap hides more than 80 m of missing path.
     """
     lon, lat, t, ele = seg[:, 0], seg[:, 1], seg[:, 2], seg[:, 3]
@@ -934,7 +1000,7 @@ def write_rides(pieces, segs, path, ride_rows):
         "type": "FeatureCollection",
         "name": "rides_clipped",
         "description": (
-            "Holden's AllTrails rides clipped to the Turkey Bay OHV polygon plus 100 m. "
+            "Ride GPS tracks clipped to the Turkey Bay OHV polygon plus 100 m. "
             "Per-point time, speed_mps, elevation_m, and matched_segment (official id or null) "
             "line up with the coordinates. A null match is not a trail."
         ),
@@ -962,7 +1028,7 @@ def write_usage_geo(rows, segs, path):
     payload = {
         "type": "FeatureCollection",
         "name": "trail_usage",
-        "description": "Official segments Holden rode. Geometry is the official line, not his track.",
+        "description": "Official segments with ride overlap. Geometry is the official line, not the GPS track.",
         "crs": {"type": "name", "properties": {"name": "urn:ogc:def:crs:OGC:1.3:CRS84"}},
         "features": features,
     }
@@ -1193,7 +1259,7 @@ def main():
     ]
     before = {path.name: path.stat().st_mtime_ns for path in watch}
     ride_rows = []
-    for path in GPX_FILES:
+    for path in gpx_paths():
         print(f"clip {path.name}", flush=True)
         ride_rows.append(clip_ride(path, boundary))
     ride_rows.sort(key=lambda row: row["date"])

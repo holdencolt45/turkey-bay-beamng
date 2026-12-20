@@ -20,7 +20,7 @@ Drag to orbit, right-drag to pan, wheel to zoom. The north arrow and the scale b
 - Lake water: on. A flat plane at 0.75 m above terrain zero (107.75 m NAVD88).
 - Trees: 23,469 cones, off until toggled. One crown per 24 m cell, sized by height, from `data/processed/trees_local.csv` (227,307 rows before thinning).
 - Trail widths: 62 measured cross-sections, off until toggled. Guessed 4 m widths are the gray ones on that same layer.
-- Holden's rides: unavailable. `data/processed/rides_clipped.geojson` is not here yet.
+- Ride tracks: unavailable. `data/processed/rides_clipped.geojson` is not in the public tree.
 - Off-trail reference: unavailable. No off-trail geojson in `data/processed` yet.
 
 A missing layer stays in the list, grayed out, with the reason.

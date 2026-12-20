@@ -15,6 +15,20 @@ The map is already drivable in BeamNG:
 
 A follow-up update (in progress) adds land-cover ground colors, real gravel on the forest roads, and a dirt berm with an invisible wall at the map edge.
 
+## Review spots
+
+On this machine, `tb-review` starts BeamNG in Turkey Bay on a list of spots. Ctrl+Right moves to the next spot. Ctrl+Left moves to the previous one. The spot name shows on screen.
+
+```bash
+tb-review fords
+tb-review ponds
+tb-review bluffs
+tb-review boulders
+tb-review
+```
+
+The command with no list turns review mode off and does not launch the game. A normal start then uses the main trail spawn. The lists live in `review/`. Rebuild them after a later pass with `python3 src/15_review_spots.py`.
+
 ## 3D viewer
 
 You can look at the terrain, aerial photo, trails, and trees in a browser without opening the game.
@@ -49,7 +63,9 @@ The scripts write the playable level into the local BeamNG mods folder, not into
 
 ## License
 
-The **code** in this repository is [MIT](LICENSE). **Data** follows its sources' licenses, summarized below and in [SOURCES.md](SOURCES.md).
+The **code** in this repository is [MIT](LICENSE). **Data** licenses and attribution are in [LICENSE-DATA.md](LICENSE-DATA.md), summarized below and in [SOURCES.md](SOURCES.md).
+
+Unofficial fan-made map, not affiliated with or endorsed by BeamNG GmbH. Requires a legal copy of BeamNG.drive; stock game assets are referenced by path and not redistributed.
 
 ## Data credits
 
@@ -57,6 +73,7 @@ The **code** in this repository is [MIT](LICENSE). **Data** follows its sources'
 - **OpenStreetMap** roads and trails: © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright). Attribution is required. Share-alike applies to a public database derived from OSM ways. Features in the mixed GeoJSON files have a `source` field that says which lines came from OSM.
 - **USDA Forest Service** Land Between the Lakes recreation sites, OHV trails, and Motor Vehicle Use Map (MVUM) roads: U.S. government work, treated as public domain. Acknowledgement of the Forest Service is requested.
 - **Aerial imagery:** USDA National Agriculture Imagery Program (NAIP), 2022. U.S. government work, public domain.
+- **Kentucky Lake chart:** U.S. Army Corps of Engineers Nashville District, Kentucky Lake navigation chart 7, used for the pass 4 lake bed. U.S. government work, public domain.
 
 BeamNG stock meshes, textures, and materials are **referenced, not redistributed**. You need your own copy of BeamNG.drive to play the map.
 
